@@ -10,3 +10,4 @@ Página web personal creada en 1º DAW para practicar Git y GitHub.
 ## Autor
  
 Martín Rodríguez - IES Oretania (Linares)
+Curso 2026/2027
